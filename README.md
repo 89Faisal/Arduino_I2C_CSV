@@ -35,3 +35,4 @@ _Note:_ When running the Python script, make sure the Arduino Serial Monitor is 
 
 Currently, this project demonstrates a simple setup involving three basic data parameters.
 However, the same approach can be extended to multiple or more complex sensors, allowing integration into larger systems that require real-time, logged data for intelligent analysis and automation.
+https://youtu.be/bwsOwuwWv1w
